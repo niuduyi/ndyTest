@@ -1,0 +1,10 @@
+{
+  "name": "ndytest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "我的测试仓库",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}

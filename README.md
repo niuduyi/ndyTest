@@ -5,5 +5,8 @@
 ## 运行
 
 ```bash
-node src/index.js
+npm start
+npm test
 ```
+
+`npm start` 会打印当前机器的主机名、系统和 Node 版本。
